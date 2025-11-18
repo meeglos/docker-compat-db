@@ -1,0 +1,20 @@
+{
+  "portainer/portainer-ce": {
+    "2.33.3": "Bug crítico: corrupción de base de datos (Issue #12925)",
+    "2.32.0": "Incompatibilidad con Docker API 1.44+"
+  },
+  "jc21/nginx-proxy-manager": {
+    "2.11.0": "Error en renovación Let’s Encrypt",
+    "2.10.4": "Fallo en la carga de la interfaz web"
+  },
+  "plexinc/pms-docker": {
+    "1.41.0": "Corrupción de metadatos al sincronizar en Nvidia Shield",
+    "1.30.0": "Requiere permisos de transcoder no incluidos"
+  },
+  "qbittorrent": {
+    "4.6.0": "libtorrent v2.0 rompe UPnP"
+  },
+  "froodle/s-pdf": {
+    "latest": "Sin problemas reportados"
+  }
+}
